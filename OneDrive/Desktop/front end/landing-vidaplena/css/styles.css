@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5faf7;
+    color: #333;
+    transition: 0.3s;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: #2e8b57;
+    color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d9f7e8;
+}
+
+/* BANNER */
+.banner {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(
+        rgba(46, 139, 87, 0.7),
+        rgba(46, 139, 87, 0.7)
+    ),
+    url("https://images.unsplash.com/photo-1506126613408-eca07ce68773")
+    center/cover;
+    color: white;
+}
+
+.banner h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+/* BOTONES */
+button {
+    padding: 12px 25px;
+    border: none;
+    background: #3cb371;
+    color: white;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2e8b57;
+}
+
+/* SERVICIOS */
+.productos {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 60px 20px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.productos h2 {
+    width: 100%;
+    margin-bottom: 30px;
+    color: #2e8b57;
+    font-size: 32px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 280px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: #2e8b57;
+    margin-bottom: 10px;
+}
+
+/* NOSOTROS */
+.nosotros,
+.contacto {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.nosotros h2,
+.contacto h2 {
+    color: #2e8b57;
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+.nosotros p,
+.contacto p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+}
+
+/* FOOTER */
+footer {
+    background: #1f5e3c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* MODO OSCURO */
+.dark {
+    background: #1e1e1e;
+    color: white;
+}
+
+.dark header {
+    background: #14532d;
+}
+
+.dark .card {
+    background: #2c2c2c;
+    color: white;
+}
+
+.dark footer {
+    background: #111;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    .banner h2 {
+        font-size: 32px;
+    }
+
+    .productos {
+        flex-direction: column;
+        align-items: center;
+    }
+}
